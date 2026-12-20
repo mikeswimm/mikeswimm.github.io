@@ -1,0 +1,14 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <title>{% if page.title %}{{ page.title }} | {% endif %}{{ site.title }}</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta property="og:title" content="Mike Swimm">
+    <meta property="og:description" content="Composting, rewilding, native plants, and building stuff.">
+    <meta property="og:image" content="https://mikeswimm.org/assets/images/mds.jpg">
+    <meta property="og:url" content="https://mikeswimm.org/">
+    <meta property="og:type" content="website">
+    <link rel="stylesheet" href="{{ '/assets/css/bootstrap-theme.css' | relative_url }}">
+    {%- feed_meta -%}
+  </head>

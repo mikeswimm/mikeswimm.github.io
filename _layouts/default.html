@@ -1,0 +1,10 @@
+{% include head.html %}
+<body class="d-flex flex-column min-vh-100">
+
+    {% include header.html %}
+    <main class="container flex-grow-1">{{ content }}</main>
+
+    {% include footer.html %}
+    <script src="{{ '/assets/js/bootstrap.bundle.min.js' | relative_url }}"></script>
+</body>
+</html>

@@ -1,35 +1,28 @@
-<footer class="footer mt-auto py-3 bg-light h-card">
-  <data class="u-url" href="{{ "/" | relative_url }}"></data>
-  <div class="container py-3">
-    <div class="row">
-      <div class="col">
-        {%- if site.author %}
-        <ul class="contact-list list-unstyled">
-          {% if site.author.name -%}
-            <li class="p-name">{{ site.author.name | escape }}</li>
-          {% endif -%}
-          {% if site.author.email -%}
-            <li><a class="u-email" href="mailto:{{ site.author.email }}">{{ site.author.email }}</a></li>
-          {%- endif %}
-        </ul>
-        {%- endif %}
-        <!-- <p class="feed-subscribe">
-          <a class="btn btn-orange text-white" href="{{ 'feed.xml' | relative_url }}">
-            <i class="bi bi-rss-fill"></i>
-            <span>Subscribe</span>
-          </a>
-        </p> -->
-      </div>
-      <div class="col">
-        <p>{{ site.description | escape }}</p>
-      </div>
-    </div>
-    {%- if site.bootstrap.social_links -%}
-    <div class="row py-3">
-      <div class="col">
-        {%- include social.html -%}
-      </div>
-    </div>
-    {%- endif -%}
-  </div>
-</footer>
+<div class="container">
+    <footer class="d-flex flex-wrap justify-content-between align-items-center py-3 my-4 border-top">
+        <div class="col-md-4 d-flex align-items-center">
+            <!-- <a href="/" class="mb-3 me-2 mb-md-0 text-body-secondary text-decoration-none lh-1" aria-label="Bootstrap">
+                <svg class="bi" width="30" height="24" aria-hidden="true">
+                <use xlink:href="#bootstrap"></use>
+            </svg>
+            </a> -->
+            <span class="mb-3 mb-md-0 text-body-secondary">© 2026 Mike Swimm</span>
+        </div>
+        <!-- <ul class="nav col-md-4 justify-content-end list-unstyled d-flex">
+            <li class="ms-3">
+                <a class="text-body-secondary" href="#" aria-label="Instagram">
+                <svg class="bi" width="24" height="24" aria-hidden="true">
+                    <use xlink:href="#instagram"></use>
+                </svg>
+            </a>
+            </li>
+            <li class="ms-3">
+                <a class="text-body-secondary" href="#" aria-label="Facebook">
+                <svg class="bi" width="24" height="24">
+                    <use xlink:href="#facebook"></use>
+                </svg>
+            </a>
+            </li>
+        </ul> -->
+    </footer>
+</div>
