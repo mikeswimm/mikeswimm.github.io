@@ -36,3 +36,8 @@ exclude:
   - vendor/gems/
   - vendor/ruby/
   - mikeswimm.github.io.code-workspace
+
+collections:
+  books:
+    output: true
+

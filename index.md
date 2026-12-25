@@ -16,8 +16,8 @@ layout: home
 
 <div class="row">
   <div class="col-lg-2"></div>
-  <div class="col-lg-4">
-    <img src="/assets/images/mds.jpg" alt="" width="300" height="300">
+  <div class="col-lg-4 px-0">
+    <img src="/assets/images/mds.jpg" alt="" width="300" height="300" class="w-100 h-auto">
   </div>
   <div class="col-lg-4">
     <p>Hello there! I'm Mike. I live in Chapel Hill, NC with my wife and daughters.</p>
@@ -27,9 +27,16 @@ layout: home
   </div>
     <div class="col-lg-2"></div>
 </div>
+<div class="row">
+  <div class="col-lg-2"></div>
+  <div class="col-lg-4">
+  <h2>Currently Reading:</h2>
+    {% for book in site.books %}
+    <p>{{ book.title }}<br/>
+    by {{ book.author }}</p>
+    {% endfor %}
+  </div>
+  <div class="col-lg-4"></div>
+  <div class="col-lg-2"></div>
+</div>
 
-
-<!-- {% for book in site.books %}
-  <h2>{{ book.title }} - {{ book.author }}</h2>
-  <p>{{ book.content | markdownify }}</p>
-{% endfor %} -->
